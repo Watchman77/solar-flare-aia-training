@@ -1,0 +1,21 @@
+{
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+  "COMPLETION_LEDGER.md": "ffbf26b0cd15c21177259c439d5598a613b72f7556779056dadb0c862ade8900",
+  "README.md": "11b10ac5f0cd0d64773ae467afdca8251977ad68be6811aeb0be8ad2c3e0d113",
+  "attribution_125_figure_review_v2/CLOSEOUT.md": "345d81e69ef90ec4e06006fe0fb5d4484288b64bf37a2c4f478f4dd37c9bef60",
+  "attribution_125_figure_review_v2/render_saved_maps.py": "0cb945898e8c160becc503a10fb52b4af616af3e75b8dcaa81636175080644ef",
+  "compact_receipts.json": "5fd76ea1bab21ae9419cb40b49dd341dc087bce9246fb12cb7efedf4ea72c250",
+  "endpoint_125_implementation_v1/endpoint.py": "eb1d072535e8f0a736966e6242f44a5e808c6182e5e738614709b4a8a8508560",
+  "endpoint_125_implementation_v1/test_endpoint.py": "71d5bc1acb7a221a885e5d72621bac64df2748a24b504796fd805ca03dcbbc21",
+  "endpoint_125_partial_release_v1/RELEASE.md": "aacbdec8dab52efb379f3b870356ef2a8063005616fe9de13515e56680ececcf",
+  "gradient_qualification_implementation_v1/LIMITS_REVIEW.md": "e1ab2fc638dfd5c6fd377b575f90f6a6f1bcb5d2053f5f081f5c0a8fcf027cb8",
+  "gradient_qualification_implementation_v1/qualification.py": "d2d1eb960e262b2f059e9c36d9ca3a98cfa47e35c616d8f85307fcfd895a79ad",
+  "gradient_qualification_implementation_v1/test_qualification.py": "c565a0d7a7d9378f2b6401f5c8576d725bc9843d6526d03a674d3a3df9f0f9ab",
+  "gradient_qualification_protocol_v1/PROTOCOL.md": "4c973447e1e008082caed854eb7297bfd4e822c1fc7b0860207a54c58e9a745e",
+  "production_attribution_125_draft_v1/SOURCE_REVIEW.md": "11d2bf4d9eb36401b245d4fde03e4f2a77d580674242173bbea3e3404b7be2a2",
+  "production_attribution_125_draft_v1/attribution_core.py": "257cf3964396e4b98f7281c7c466bf7e6bea52698fef9353303bc6facfc25c1f",
+  "production_attribution_125_draft_v1/attribution_phase.py": "e93778d8d562a5d73c59d986fa5af7ad1a4a6e35a466a166d3f59411f70f373c",
+  "production_attribution_125_draft_v1/supervise.py": "c52314a696f22a6f116905240d7780b3f155dc9b125c76f6cf48cb96ffb31ca8",
+  "production_attribution_125_draft_v1/test_review.py": "bede5fa4d9bcc833e878450d54922f9f0c799c12add1b131423c4cfdcf911886",
+  "reconstructed_companion_protocol_v1/PROTOCOL.md": "e9ebb33f8be4a0872179549b8730facb569f340d5d3277f5f8816056d56f6410"
+}
