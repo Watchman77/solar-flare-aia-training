@@ -1,0 +1,122 @@
+{
+  "status": "sealed_2022_only",
+  "dataset_root": "LOCAL_DATASET",
+  "cases": 9009,
+  "blocks": 18,
+  "duplicates": 0,
+  "omissions": 0,
+  "source_release_sha256": "a9dd356490961c37364620ea13be7f4b6c32f1811eba88104c9ef01ce7155992",
+  "independent_verification_sha256": "baefc02244418b6d1efcc6ae9f2cd4918803900ec3b8f4cd264437399410bd1a",
+  "reconciliation_sha256": "cff3fb31ac15b18d2290c48c4b0fabf8172814259c54882301d58c004c98cef9",
+  "actual_continuation_exit_sha256": "ac266952ae5dc2bcf8c7e14abc76944f4c805199ba4eb046d570ab558c9637d6",
+  "blocks_evidence": [
+    {
+      "block": "2022_00000_00512",
+      "scoring_exit_sha256": "fc38b9c34efccb5ab29329f5e7c4cb0e653b35e5bdb4ea64e9c85d6c0365b169",
+      "review_exit_sha256": "dbb6ec8360b498fac6528ea7e7fd6a9bfbfcb5dff1bbfbba72814988082d93aa",
+      "predictions_sha256": "98c1aeccaa571cdc96fb45b6f395dfd5b3122ece8960ab49190984069a85e117"
+    },
+    {
+      "block": "2022_00512_01024",
+      "scoring_exit_sha256": "1be375730a12451511d21314ba0a2c1d557e9c7087f82c9ef4e2d89735eb9a58",
+      "review_exit_sha256": "149be2846b91a87542adc9c5e51269c046db24709baf2a96c86dc783f9bc6ded",
+      "predictions_sha256": "ed67352da048e1822ac8307f9a732fb6df1d4d8acd91f119becc4d341dd7e02d"
+    },
+    {
+      "block": "2022_01024_01536",
+      "scoring_exit_sha256": "a5ae0e6df3185113927e68560a2efdd852a6d30cf0923b531aab2f5ffce49e9c",
+      "review_exit_sha256": "3ed2a0a3cb70b5736965cbfe21c4b6319f6ae24aaa76d335c0ef3fdf157e8a19",
+      "predictions_sha256": "4a6a42ab70d8749ad8db46757f63b23d849f51b77e8bdfc60cdbcb5b8acc9296"
+    },
+    {
+      "block": "2022_01536_02048",
+      "scoring_exit_sha256": "9ec78581be3bb8d5322642c7c571cbe7b4fa22c5885602a99a7a30a313c57f91",
+      "review_exit_sha256": "f6ace3bf180722543b30f5679b0bff351114959ebf28a3e57522cef4bdda1b3c",
+      "predictions_sha256": "538950d667e443ae3620041258e173b8e9140bfc4ceb8a8a70b8d7887f17b3ea"
+    },
+    {
+      "block": "2022_02048_02560",
+      "scoring_exit_sha256": "4c489c68833111a6e0df62ee7f846a2f7b07e704e92e7cfc57e969485539ac14",
+      "review_exit_sha256": "d955a5d5319a3df9785e511ff09d6c7a6cfcef071b9609142deb89b84d05edcf",
+      "predictions_sha256": "dd5e627fcfd3d5546fbbabeb45b88fb01b9df22136d7b09dde3ec5d586dc9e70"
+    },
+    {
+      "block": "2022_02560_03072",
+      "scoring_exit_sha256": "f4060cba69d795946114bbf25428639c94fdf6df9f6b8fa68edea95b7169eab7",
+      "review_exit_sha256": "3badca02c1c3668bff2a0dde98d249c38f22bcd4445d7d290523a9c8ad676c7d",
+      "predictions_sha256": "bfc4f0f371623daccc10ea5ea3f7f6c52b7c6d876010bf79f0e475d7abc95b1d"
+    },
+    {
+      "block": "2022_03072_03584",
+      "scoring_exit_sha256": "782e04a68ff9217b1a81a53c41727980b1e13b672d348bc676f2ef54c56c19f0",
+      "review_exit_sha256": "850f25addb559488ed0428741f819ef49da2bfb5f32a91035ae98431276e0633",
+      "predictions_sha256": "3ab67b17e948484038c6ccba612f09a114e91d457654a81a057ac57b3e1eb699"
+    },
+    {
+      "block": "2022_03584_04096",
+      "scoring_exit_sha256": "50ba604dcb7c0d14ef44d4431bd9ee64fb0797b64cedb006c1fbaf7fce4a0c4e",
+      "review_exit_sha256": "523c0f43b0173d32a3f819e83bdf6c3fadb5997b83f55d21f562ea0676b48c7f",
+      "predictions_sha256": "555bf85ee1c4c7c8e9daa5b121bd153a0833ce3b5d206b84d5e623c3989756c9"
+    },
+    {
+      "block": "2022_04096_04608",
+      "scoring_exit_sha256": "8acce498781ad9a3623ebce43b1199eda44c5d800a20c35fef766f57c4a282d9",
+      "review_exit_sha256": "9bd6ca5f2c3bd2338ecc6c7b4476e3a45107869f34579d9467cf38bd1ef70730",
+      "predictions_sha256": "359c9e4c3aacd20dfd0aaed1dd07726b8cb1c63bc3c2035c27071ff0b304e4e0"
+    },
+    {
+      "block": "2022_04608_05120",
+      "scoring_exit_sha256": "308cf2880ffa4e04f1329afa5f82b48095f8335b298f718fc63066713fef79e3",
+      "review_exit_sha256": "e7a2496cdda28cf0b2d9b9dafa7dfdb0e60a2097b333bf89fc5de5e4b66761b1",
+      "predictions_sha256": "193eb8d98dc032fa3facc1c87113c00ea2e5438c0bebe493356d6d9257ec6c7d"
+    },
+    {
+      "block": "2022_05120_05632",
+      "scoring_exit_sha256": "8aa827312427424603a47d00d5fc94b2c07bec344a57a550c4ec042970cbb197",
+      "review_exit_sha256": "3e51b458c5ba87138ba628944d0df0f49c25611eac3e64f2926d7e6f81cb71cd",
+      "predictions_sha256": "de090329a03d6115600e5d55492dbb6496838189df9109638f00362152e60e58"
+    },
+    {
+      "block": "2022_05632_06144",
+      "scoring_exit_sha256": "4df5bace1b15e94c7913f3b3eab3fe757f8b932334a0c374a53f244af094e860",
+      "review_exit_sha256": "e9af7abf55b3ff198690cc0ac40c1c4c0aec9d9e793029e1eef4a1500382719d",
+      "predictions_sha256": "61bd0e5d6428b902bc1c1834445e1a4be8bdabd77b87f7f5f5413dd456b18482"
+    },
+    {
+      "block": "2022_06144_06656",
+      "scoring_exit_sha256": "f28c2d7f20d17d9819ee3cfa6ae2c1c1316c2d3b04d405c4d699a7a7f93f8e3d",
+      "review_exit_sha256": "c179ff2360ad4640972cc3e18e4105dce92d8a22b495ce37e8a38e5d4efbd3f0",
+      "predictions_sha256": "5a726e3310666f7f205a916185cea170c706793ee8ed122d458563bdfa36b535"
+    },
+    {
+      "block": "2022_06656_07168",
+      "scoring_exit_sha256": "c01bc1249e4abfda6ba23175b30d8b82e596d33d6fde77ab9df9e41fa73d83b8",
+      "review_exit_sha256": "69b0d9911eeb8d1f1b0050edae508ec2015ba4cf55729fcd4a2337f4047ad5ae",
+      "predictions_sha256": "1d961a74739ce0ce3aa523e95d1ab84e96196592829938580a2def84a1d367c6"
+    },
+    {
+      "block": "2022_07168_07680",
+      "scoring_exit_sha256": "92b7f59c2fc7f21e6145ff96a7be0c00c8f77e8bfd5af9285a73b95c6ea56ea8",
+      "review_exit_sha256": "a3d370edc270ab928a95386e3e3a984ca988ec5d3fd1aba44833a62d5ca59b78",
+      "predictions_sha256": "4d5a7ac90bc25ec3b031db0827b02a3a6686c93be664da8f23c2f7133225a70c"
+    },
+    {
+      "block": "2022_07680_08192",
+      "scoring_exit_sha256": "c08052bba5fbcc8655a019cb4990359110db9548fbd6b635a76e1deeacdd5615",
+      "review_exit_sha256": "de5f9489c1366c1f79fb7e7074abe3dde3c6a4640bd713eab42dca2c5d86e881",
+      "predictions_sha256": "5fd66bc15bbb55bc7f11e9d09a1740830015405866f112d21b4b80f744cd2321"
+    },
+    {
+      "block": "2022_08192_08704",
+      "scoring_exit_sha256": "4694752c956965e5c89f68fe7035e68ca1a3610a960c9bc169f8bff4f1c90caf",
+      "review_exit_sha256": "cbaf82e1f1df801a0907276beffc5c71fa71b542029b79f3ac4b2fefdcb753c1",
+      "predictions_sha256": "86b36f91ab6a67868d1160cac0464130f211a49b251dd75db86a851ab3f62c34"
+    },
+    {
+      "block": "2022_08704_09009",
+      "scoring_exit_sha256": "c927469ca978f263ec513e89c6ae63ee1c8ca7ed29bba0670a4992d5ef239a36",
+      "review_exit_sha256": "508b231f4be785d6f619d80cb2a91e70be3ab15f879cd382d8478398fc14918c",
+      "predictions_sha256": "bb28f7376b62ded575487f5001746602befa1f7e7beb0082be8336fecbaf01b9"
+    }
+  ]
+}

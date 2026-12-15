@@ -1,0 +1,21 @@
+{
+  "status": "accepted retrospective comparison",
+  "evaluation": {
+    "status": "accepted separate frozen primary and supplementary evaluations",
+    "launcher_actual_exit_sha256": "9fac0c4992e0dff3fdf911553584c55ef91f3a1f74a6a19f799b15d19ccae587",
+    "no_scoring_worker_replay": true,
+    "review_actual_exit_sha256": "60412eb91666efb956cabac3c05999c6a767d3cf044a31413cc00bf9ca2611f0",
+    "independent_review_sha256": "952e0d1c115e2c092395209849a578424d82ff758d87e212ce0e6a8c5b79a5fd",
+    "analysis_actual_exit_sha256": "55a436537e99398cf3add098bc562aed8e8ee26e8a17a58fee45f14e85d9c521",
+    "recovery_release_sha256": "393796cfea939c32790cd753c7b5e0b0e113b414d25107528185bebdf37d67c3",
+    "analysis_hashes": {
+      "supplementary_2026": "f489786f12611e806b6603ea1b58ed83b44b849bcfcb6fd21965c067fccdbfc9",
+      "primary_cycle25": "043161fe09503eb68312811339f380430c1e21e6e5767b1173b233b6679e8b74"
+    }
+  },
+  "later_years": "separate primary 2021-2025 and supplementary 2026",
+  "limits": "one seed, unequal capacity, archival and follow-up limits",
+  "calibration": "accepted Cycle24 reserved groups",
+  "fits": 8,
+  "thresholds": "accepted separate Cycle24 reserved groups"
+}

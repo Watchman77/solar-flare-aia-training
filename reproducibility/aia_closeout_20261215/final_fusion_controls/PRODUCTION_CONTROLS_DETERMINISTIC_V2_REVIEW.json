@@ -1,0 +1,28 @@
+{
+  "release_sha256": "0ccf162caa9544cab4d85c93b9a3d12f84cb2fbecceac6729e9dc80c0d79f9ae",
+  "source_sha256": "cb59e77b29756336595b25c0d45fdea7c1eb1c3840239e54a38a002adf6d66f8",
+  "diff_sha256": "d1f30815bd8057256397ee18952de84fa12d222a842bb6f12471d59f31176bcb",
+  "review": "Only the deterministic cuDNN flag and effective-setting receipt checks changed in executable source; original phase gate and scientific checks retained.",
+  "remaining_seconds": 10144,
+  "remaining_bytes": 1967260054,
+  "phase_seconds": {
+    "zero": {
+      "worker": 825,
+      "reviewer": 851
+    },
+    "controls": {
+      "worker": 4500,
+      "reviewer": 4500
+    }
+  },
+  "preflight_map_bytes_estimate": 1585681104,
+  "prior_usage": {
+    "observed_output_bytes": 174155629,
+    "charged_output_bytes": 180000000,
+    "charged_wall_seconds": 630,
+    "prior_r1_wall_seconds_rounded": 105,
+    "diagnostic_supervisor_wall_seconds_rounded": 520,
+    "zero_worker_seconds_charged": 49,
+    "zero_reviewer_seconds_charged": 49
+  }
+}

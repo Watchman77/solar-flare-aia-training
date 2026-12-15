@@ -1,0 +1,12 @@
+{
+  "svml_z0_asinh_s_la.s": {
+    "url": "https://raw.githubusercontent.com/numpy/SVML/32bf2a98420762a63ab418aaa0a7d6e17eb9627a/linux/avx512/svml_z0_asinh_s_la.s",
+    "sha256": "0455b000b2f2ae5b8fa518652222529b00c85776a133f9f517a44059ce638a50",
+    "bytes": 16163
+  },
+  "SVML_LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/numpy/SVML/32bf2a98420762a63ab418aaa0a7d6e17eb9627a/LICENSE",
+    "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+    "bytes": 1543
+  }
+}

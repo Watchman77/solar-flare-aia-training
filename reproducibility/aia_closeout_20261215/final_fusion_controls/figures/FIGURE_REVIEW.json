@@ -1,0 +1,19 @@
+{
+  "acceptance_seal_sha256": "5c7ed43a204a1d7ecf484ef859026647e69ee1e220be2e5f52b5f7bb83b910bb",
+  "summary_source": "hash-checked worker and independent reviewer receipts",
+  "completed_maps": 84,
+  "selected_cases": 7,
+  "region_components": 4,
+  "flagged_controls": 0,
+  "review": [
+    "Shared signed-cosine axis from -1 to 1 and visible zero line",
+    "Correct AIA and SHARP labels and reference/reset groups",
+    "Anonymous component colors with repeated components disclosed",
+    "Seven points per reference and 21 case-seed points per reset and branch",
+    "Tables and figures reproduced byte-for-byte from the anonymous plotting table"
+  ],
+  "figure_sha256": {
+    "reference_sensitivity.png": "c8392b322a812b4681ef88b8367061f532a1de1761125c89f2a69d7c52bb5b8e",
+    "reset_sensitivity.png": "c4092b8b32056c8f52db2407ca67e18271bfe3638a130b07d5a043304d75cf2a"
+  }
+}

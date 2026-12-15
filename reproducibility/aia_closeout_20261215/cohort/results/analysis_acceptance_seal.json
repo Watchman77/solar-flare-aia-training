@@ -1,0 +1,53 @@
+{
+  "status": "accepted_frozen_results_analysis",
+  "primary_cases": 45403,
+  "supplementary_cases": 12159,
+  "cohorts_combined": false,
+  "prior_inspection_disclosed": true,
+  "plan_sha256": "165906e77adf199695d332729edf2c041925b7f920c0147b15b384c9a171fb1d",
+  "actual_exit_sha256": {
+    "analysis": "20251051329d2c6114d304a1f9d70abb25392ddb5d05287d8e82f5ac939d610d",
+    "plot": "04ddd7b641dfa8d47470d202b0d05d97f3b31a009126f3394454307464f9d50d",
+    "review": "d9da56a7d5ed06d22e102da8c238a9b972a1b9d34d311a665171147fc13647af"
+  },
+  "independent_review_sha256": "e353caa9e8c55615837c1f66bf6d9461835722de4983e4a685c300e12b7aa836",
+  "visually_inspected_figures": {
+    "primary_2021_2025_reliability.png": "f73326fba537d41c730a393febc71e906bd38d9b3aa3c195800072f3db4d35bb",
+    "supplementary_2026_reliability.png": "aa1304e156c03bac30980f8b9d355271d0ac595243b7933ef8f234035facd233"
+  },
+  "visual_checks": [
+    "separate cohort and prior-inspection titles",
+    "labelled probability axes and diagonal",
+    "raw and calibrated score support panels",
+    "interval bars only where supported",
+    "readable legends"
+  ],
+  "result_sha256": {
+    "analysis_actual_exit.json": "20251051329d2c6114d304a1f9d70abb25392ddb5d05287d8e82f5ac939d610d",
+    "analysis_console.txt": "19a98e5f69dd0bc2277ffef8ef9108e01bf4de0dafa784aada38eb0f82f397d5",
+    "annual_descriptive.csv": "d289ef73136f7f08879a585412af352ed3d9e7211283c603f9518fbd6c419358",
+    "coverage_missingness.csv": "e7972d3e6e28c583f3875cf22fa7a4d9ed8f0810de3c0f2775c5793237524270",
+    "ece_sensitivity.csv": "ca764536bd818464052e25be8ad28a17657efe43a46a3035c7acc6ad34a6355e",
+    "independent_numerical_review.json": "e353caa9e8c55615837c1f66bf6d9461835722de4983e4a685c300e12b7aa836",
+    "matched_differences.csv": "86229baa76ef4ae307facc3f09fbc2e206efe896154df685461e7942847b79ab",
+    "plot_actual_exit.json": "04ddd7b641dfa8d47470d202b0d05d97f3b31a009126f3394454307464f9d50d",
+    "plot_console.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "point_metrics.csv": "e565fe73f9db986bc96d2571291af5de88706b4e81109f0ca60c8b16e0bf1e07",
+    "primary_2021_2025_reliability.pdf": "09cd81817b1bf2c122cf801bdd3fbbccc7acc9c9ac7897d4149cfceb0b7e8ebf",
+    "primary_2021_2025_reliability.png": "f73326fba537d41c730a393febc71e906bd38d9b3aa3c195800072f3db4d35bb",
+    "reliability_bins.csv": "519c75c1fd816a01c6c11eae8cf7820a3dd13e6a23b06f137406c12a76c0af1d",
+    "reliability_intervals.csv": "0d1d9bf0737a80b2237cecaf02dd6fc1fa57213d53ab3eb21f5a8712aa78d0de",
+    "review_actual_exit.json": "d9da56a7d5ed06d22e102da8c238a9b972a1b9d34d311a665171147fc13647af",
+    "review_console.txt": "e3a65d53515721bad301377e742974eac7dfe96ab81a2e06a7acf258c5638228",
+    "supplementary_2026_reliability.pdf": "3f88c1a4ff073a61d7321f3af5c2bf385331626fa1a6106152cda7a209f2d3a2",
+    "supplementary_2026_reliability.png": "aa1304e156c03bac30980f8b9d355271d0ac595243b7933ef8f234035facd233",
+    "uncertainty.csv": "8d1bc17b5e3adc545ad9bb2e373cfd3cf6df6434351cfff67f06ca4712de3fec"
+  },
+  "analysis_scope": "frozen predictions only, no fitting or inference",
+  "unavailable": [
+    "sealed 2026 comparator",
+    "frozen training prevalence reference",
+    "2026 boundary-review flag",
+    "wider eligible-population denominator for 2026"
+  ]
+}

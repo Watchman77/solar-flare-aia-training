@@ -1,0 +1,105 @@
+{
+  "transfer_manifest": {
+    "sha256": "84a18c03587210214f9c76a1df198218654d3d2d3447a2496128b3a044e7e1f3",
+    "location": "University OneDrive handover / EXPECTED_AIA_FILES.csv"
+  },
+  "frozen_primary_index": {
+    "sha256": "69aa3296579152cf6abefe5ed8109030665333f205364b5ce370a63c31c93e43",
+    "location": "Verified Seagate AIA_Project frozen evaluation-preparation primary index"
+  },
+  "frozen_checkpoint": {
+    "sha256": "c5d89b06eaf5029bd80eb1f07a81d2e410e80da8ee23b8373d46ea358148d454",
+    "location": "Verified Seagate AIA_Project frozen final refit checkpoint"
+  },
+  "historical_evaluation_archive": {
+    "sha256": "a15bcc31758434389f60623c55f6c78925a2af84733b2be147121067870f5a2e",
+    "location": "University OneDrive historical source bundle ZIP"
+  },
+  "cache_inventory": {
+    "sha256": "dec0f2266bbb0e87c6164e29cae8de52d882946ad9fe65ae848c83772a8783b9",
+    "location": "University OneDrive Desktop AIA cache-inventory handover"
+  },
+  "native_candidate": {
+    "sha256": "94a382d10794a3e86a53300a0b20d50b133194f3386771b646d536940102a730",
+    "location": "School local accepted Windows SVML canary, candidate.dll"
+  },
+  "reference_constant_table": {
+    "sha256": "a66bcb24ac978a39a0647f3f8ff67fd58b65c04491ebc7920e905533984d1526",
+    "location": "University OneDrive exact preprocessing source bundle"
+  },
+  "normalized_source_runtime_pins": {
+    "release_bundles": {
+      "first_2022": {
+        "source_release_sha256": "eba56109ee83b4c220b1cd04699de6360b64375aea0e8319f413ade861e39389",
+        "artifacts": "School local controller bundle/aia_first_block_controller_20261211"
+      },
+      "2022": {
+        "source_release_sha256": "a9dd356490961c37364620ea13be7f4b6c32f1811eba88104c9ef01ce7155992",
+        "artifacts": "School local controller bundle/aia_2022_v5_continuation_controller_20261211"
+      },
+      "2023": {
+        "source_release_sha256": "9c2c3efcea90b50a71acc5f607729d7ae6c6fb75d917bbac97ea14e17f38ae96",
+        "artifacts": "School local controller bundle/aia_2023_v5_controller_20261211"
+      },
+      "2024": {
+        "source_release_sha256": "1c8c1682a0f36fa2119dc12a5abbb4539f8c2364c3fa624e8069e66d67d09f90",
+        "artifacts": "School local controller bundle/aia_2024_v5_controller_20261211"
+      }
+    },
+    "runtime": {
+      "python": "1eaca0c6c6b306f084e46cd3ac96505cddae0004fb638ff0b69097f9e977d702",
+      "numpy_extension": "d98a8f4ce703bf7158f639d24ff4a55ece2753a306a3f7074b4fa670660afee5",
+      "torch_extension": "b34f87dc1c250bcb3d2078a255d1ebfe2c6247e1efe9dd1f9707194e66c83548",
+      "torch_cpu": "1f1f5a47c9187109ab47e5c6693a756297a6416146d876b904bd17c7aa8d13a0",
+      "candidate": "94a382d10794a3e86a53300a0b20d50b133194f3386771b646d536940102a730",
+      "torch_cuda.dll": "16c2224e50fe7de2b2c0b4a2974de3df77101174e56f9350910d3b2eed997bbf",
+      "c10_cuda.dll": "abde64780dc90d9385f74ff43862915bab2b97038623d391a5606b63e69e039f"
+    }
+  },
+  "frozen_input_and_pipeline_artifacts": [
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_evaluation_preparation_20261002/inputs/sharp16_matched_v1_20261001/primary_cycle25/index.csv.gz",
+      "sha256": "69aa3296579152cf6abefe5ed8109030665333f205364b5ce370a63c31c93e43"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_evaluation_preparation_20261002/inputs/sharp16_matched_v1_20261001/primary_cycle25/sharp16_raw_three_slot.npy",
+      "sha256": "21746e63ced9ae290d3332c6219502f42a4ff5f39a38fb5c485d682c075b54e2"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_20261002/official/fusion_sharp16_cycle24_final_refit.pt",
+      "sha256": "c5d89b06eaf5029bd80eb1f07a81d2e410e80da8ee23b8373d46ea358148d454"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_training_20261001/sharp16_fusion_kernel_20261001.py",
+      "sha256": "6e1bc00b47aeb5e17aef7b1ad0f57b3053f2291e5d6f7a8c15de3c76e1e8825b"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_training_20261001/input/normalisation.json",
+      "sha256": "e125bd43123e081f822a5ee29f20fa275b0fa0f18382d2b4844854bb62fabdb0"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_evaluation_canary_20261002/sharp16_evaluation_inputs_20261002.py",
+      "sha256": "f13ca28e7a8aca922702b4934a737ed094db98f0872394a2c36bf1ee02c06e2f"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_calibration_20261002/frozen_pipeline.json",
+      "sha256": "c3acb3dee4a0046d5a3668abc7ec65b0a68b6f2df4655c41504a9ff9dc9c2de9"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_calibration_20261002/platt_calibrator.json",
+      "sha256": "5af8b8818eee13c4005e73609deb9c6a9858c68b50203de25ebedc014915f76e"
+    },
+    {
+      "location": "Seagate/AIA_Project/frozen/aia_sharp16_refit9_calibration_20261002/operating_threshold.json",
+      "sha256": "904ab111c73d42bbf90f6faad621c579904c469da3afc9168df9ad60ee6a193b"
+    }
+  ],
+  "pending_block_manifest": {
+    "location": "Seagate/AIA_Project/metadata/pending_blocks.json",
+    "sha256": "ffc0ec484f660cc7073ed1ffbdf15e423ce86e081d2e5bba451ad368e4e01023"
+  },
+  "windows_uri_generation_mapping": {
+    "location": "School verified cache inventory mapping / mapping.csv",
+    "sha256": "3042fc6ed1679e8a508654fdc6715565f113d3d420b54df54ab1ddc07e9df706"
+  }
+}
