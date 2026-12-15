@@ -13,3 +13,14 @@ Publication snapshot, 15 December 2026.
 | Matched AIA modality experiment | Proposed. Existing comparisons do not isolate the contribution of case-specific imagery. |
 | GOES predictor admission and modelling | Blocked pending deployment, calibration-fit and observation timing evidence. GOES-only, SHARP+GOES and three-input comparisons remain open. |
 | Manuscript | Results tables and claim ledger prepared for review. Full research scope remains open. |
+
+## Remaining AIA work, 15 December 2026
+
+| Item | Status and next gate |
+| --- | --- |
+| Final-fusion explanation controls | Accepted complete. Both manuscript figures and the interpretation use the sealed 84-map summaries. The scope is seven fixed cases across four region components. |
+| GOES predictor eligibility | Blocked. Establish deployment identity, calibration-fit epochs and the latest contributing observation or quality-decision time for each candidate regime. Historical delivery uncertainty remains separate. |
+| GOES-only, SHARP+GOES and three-input modelling | Blocked on eligibility, then a reviewed feature protocol and independently checked feature canary. Keep model development within Cycle24. |
+| Matched modality control | Proposed. Review a fresh real-AIA versus zero-image experiment using the same architecture, training cases, seeds, transforms, recipe and selection rules. Its estimand is the contribution of case-specific AIA inputs under that recipe. No fit has been approved here. |
+| Original-model historical explanation pairs | Seven blocked by nine unresolved historical companion-image identities. Preserve the 125 accepted pairs and the 64-step flag. Any reconstructed-companion sensitivity study requires a separate approval. |
+| Final manuscript and reproducibility reconciliation | In progress. Check every table, figure and claim against accepted scope and provenance, reconcile the pending experiments, and review the public draft alongside the controlled evidence index. |

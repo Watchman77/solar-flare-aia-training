@@ -44,3 +44,21 @@ Source: [accepted cohort analysis](AIA_COMPLETE_COHORT_RESULTS.md). Table values
 ## Separate SHARP16 archive-only architecture comparison
 
 The accepted GRU and Transformer comparison uses the same archived SHARP16 cases and frozen catalogue labels. Primary AP was 0.2916 for GRU and 0.2857 for Transformer. Supplementary AP was 0.3360 and 0.3916. The paired AP and TSS region intervals included zero in both cohorts. Primary Transformer decisions reduced false alarms by 893 and increased misses by 29. Supplementary Transformer decisions increased false alarms by 63 and reduced misses by 26. Supplementary log loss favored the Transformer in region resampling, with calendar intervals withheld. Include the sealed comparison tables and figures as a separate results subsection. The SHARP16 design is single-seed and unequal-capacity, with definitive tracking and unverified upstream/follow-up support. It does not settle the incremental AIA or GOES modality question.
+
+## Final SHARP16+AIA fusion explanation controls
+
+We evaluated reference choice and parameter resets on seven fixed, previously inspected cases from four region components (two true positives, two false positives, two true negatives and one false negative). Components recur across cases. Each 256-step signed cosine compares one branch of a perturbed attribution map with the same branch of the intact zero-reference attribution for the same case. The mean and median reference tensors were derived solely from the permitted Cycle24 training membership under the sealed reference recipe. The three reset stages used the three frozen seeds, retaining the zero reference. Signed cosine describes map alignment and does not measure attribution magnitude or forecasting performance.
+
+| Condition | Comparisons per branch | AIA signed cosine, median [range] | SHARP signed cosine, median [range] |
+| --- | ---: | ---: | ---: |
+| Mean reference | 7 | 0.754 [0.151, 0.963] | 0.688 [−0.454, 0.710] |
+| Median reference | 7 | 0.654 [0.236, 0.939] | 0.688 [−0.453, 0.750] |
+| Head reset | 21 | −0.200 [−0.850, 0.837] | 0.047 [−0.877, 0.823] |
+| Head + temporal reset | 21 | 0.011 [−0.905, 0.926] | 0.207 [−0.648, 0.893] |
+| Full-model reset | 21 | 0.002 [−0.006, 0.017] | 0.350 [−0.667, 0.723] |
+
+Changing the reference produced case-specific alignment changes. AIA signed cosine remained positive for the mean and median reference in these cases, while both SHARP reference conditions included negative values. Head and head-plus-temporal resets produced both positive and negative alignment in both branches. After full-model resets, AIA alignment was consistently near zero and SHARP alignment remained variable. These are descriptive model-behaviour checks on this case set. The repeated cases, components and reset seeds do not supply independent observations, population inference, or causal or physical evidence.
+
+The worker and independent reviewer matched exactly on all 84 target-condition maps at 64 and 256 steps. The frozen completeness and stability checks passed throughout this final-fusion set. Earlier failed admission and replay attempts remain recorded. The original-model explanation study is a separate result with 125/132 completed pairs, seven blocked, and one retained 64-step completeness failure whose 256-step map passed.
+
+[Reference-sensitivity figure](final_fusion_controls/figures/reference_sensitivity.png) and [parameter-reset figure](final_fusion_controls/figures/reset_sensitivity.png). The [plotting source](final_fusion_controls/figures/plot_accepted_controls_v2.py) reproduces both from the anonymized plotting table.
