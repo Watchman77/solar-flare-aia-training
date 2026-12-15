@@ -1,0 +1,13 @@
+scope,probability,scheme,nonempty_bins,ece
+primary_2021_2025,raw,10_equal_frequency_tie_preserving,10,0.12537650342341278
+primary_2021_2025,raw,10_equal_width,10,0.12719353107217157
+primary_2021_2025,raw,20_equal_width,20,0.12719353107217157
+primary_2021_2025,calibrated,10_equal_frequency_tie_preserving,10,0.014106511300058114
+primary_2021_2025,calibrated,10_equal_width,4,0.012922075425896158
+primary_2021_2025,calibrated,20_equal_width,8,0.014173159130178185
+supplementary_2026,raw,10_equal_frequency_tie_preserving,10,0.08294994653005289
+supplementary_2026,raw,10_equal_width,10,0.0854062753663651
+supplementary_2026,raw,20_equal_width,20,0.08704122334391258
+supplementary_2026,calibrated,10_equal_frequency_tie_preserving,10,0.04676372552774997
+supplementary_2026,calibrated,10_equal_width,4,0.049074575486042965
+supplementary_2026,calibrated,20_equal_width,8,0.0491259080962822

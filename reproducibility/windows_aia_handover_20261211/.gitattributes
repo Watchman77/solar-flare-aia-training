@@ -1,0 +1,4 @@
+# Preserve exact historical source bytes and archival diff context.
+* -text
+*.s -whitespace
+*.diff -whitespace

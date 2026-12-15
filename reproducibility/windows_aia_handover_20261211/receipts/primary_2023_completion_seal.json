@@ -1,0 +1,199 @@
+{
+  "status": "sealed_primary_2023_only",
+  "cases": 11188,
+  "blocks": 22,
+  "ordered_index_match": true,
+  "duplicates": 0,
+  "omissions": 0,
+  "pinned_release_sha256": "9c2c3efcea90b50a71acc5f607729d7ae6c6fb75d917bbac97ea14e17f38ae96",
+  "frozen_index_sha256": "69aa3296579152cf6abefe5ed8109030665333f205364b5ce370a63c31c93e43",
+  "reconciliation_sha256": "666de7773c9301cc58c4d29e3ec16c4847debc6efe9e3bf787c2ae22c24de53f",
+  "actual_continuation_exit_sha256": "924237b1d4a2e1a2a5c61f89acd6effb5212814c2b97660d26b6a817356d9e1b",
+  "elapsed_seconds": 3424.0214339,
+  "output_bytes_before_seal": 27172878,
+  "timing_totals": {
+    "verified_hdd_read_and_hash_seconds": 1159.4600157994646,
+    "decode_and_preprocessing_seconds": 1419.803931799739,
+    "cuda_forward_seconds": 165.59241899993503,
+    "image_opens": 33564
+  },
+  "full_primary_performance_computed": false,
+  "evidence": [
+    {
+      "block": "2023_00000_00512",
+      "cases": 512,
+      "predictions_sha256": "fbb487a156194ed9bd781b81e55ecf2a637f155cc7b9f2b4d502d0abf6a39ae2",
+      "score_actual_exit_sha256": "1ae9259bed2e8c867ae2e6524194b1642d04b1d8fb6815eaa91024bc87575ba9",
+      "review_actual_exit_sha256": "e3d5f9d02c42dff026155a948d3b34ebc706f5d7daba355f9274ccd7c9dc3fca",
+      "independent_review_sha256": "de3bee21cb8b82cd7ebf88870cc24dcce9705c8fed8dc8fe6c4a48710b4945c2"
+    },
+    {
+      "block": "2023_00512_01024",
+      "cases": 512,
+      "predictions_sha256": "5ff83604603f2de26775eb47555acae457d34de47c793618c1ab7072fbd6b938",
+      "score_actual_exit_sha256": "8c568e6848604a2ec2bd3b2fcd732ca9ded748823d47289ed83aedf52d3cc8f0",
+      "review_actual_exit_sha256": "230e4586f68e337ec2361f871b1e7c3e7fcb801660ce6b0ba7b279275d7d970b",
+      "independent_review_sha256": "1aa32b51ffc273d7d1a530b54bead3cef937538635a6ade044d2fb7136d6ea08"
+    },
+    {
+      "block": "2023_01024_01536",
+      "cases": 512,
+      "predictions_sha256": "d9ceac7f2ea5bcf42064a770d4e2de95e377565b4d037f58431d023e60230e9d",
+      "score_actual_exit_sha256": "9484e840642db7c51969d178443fb31ecaca324325ed6c36eb93e64ccf333022",
+      "review_actual_exit_sha256": "dff660ac5a16dd716f664e9fea64d796d68e0edc3e150912d6935d8b7790ceb3",
+      "independent_review_sha256": "a5488709843a8916a7830385dd656272e4d1fa22e784081cef830cf29253bbf8"
+    },
+    {
+      "block": "2023_01536_02048",
+      "cases": 512,
+      "predictions_sha256": "df9fe44acbeafc2e9368088287dd76e3478bf70e068ef7b97f044ef1cf7f3e0d",
+      "score_actual_exit_sha256": "1971028e23ff53d4d4112a35442930991e59698a2217b92ed13aba0d755f652f",
+      "review_actual_exit_sha256": "8aa43ddd1cd32bf650881783a445f6e496053aba71642e2a13fd02ecf948841e",
+      "independent_review_sha256": "8b7e4af9649ddaa2b14506726760dbcff56d50e5025d44bb3d50624894a7e958"
+    },
+    {
+      "block": "2023_02048_02560",
+      "cases": 512,
+      "predictions_sha256": "e972bb07f5d85fb6eb7b9953564ec693924ba57a99bfb672ebeab862d41c171b",
+      "score_actual_exit_sha256": "199af5c2ea930ac93d12d133f8746c6956ad149bf117ef19a28f8bf43684e6c6",
+      "review_actual_exit_sha256": "a3343bb3c357fe64c04009c09f125cae1c5f8c361d668505d971328f917bbece",
+      "independent_review_sha256": "bc994f1ef9720ee5ca939bcdaf1c4b522ede107f9ebebddd70fc3b240238f752"
+    },
+    {
+      "block": "2023_02560_03072",
+      "cases": 512,
+      "predictions_sha256": "de4c7096f9b3dfcce5a07566ad324cd3c8d6f69dfe1dc994a6af7dae60dc074b",
+      "score_actual_exit_sha256": "ed612c6318498f41e9b93631ed913d55d5d8188f59ac8f990c88445c076df570",
+      "review_actual_exit_sha256": "e2006febe72b776a57d7271b86e9d10dfe0c9e39e47a7d1f54262fda4432a6d5",
+      "independent_review_sha256": "d2251cf4dc13941f5b491fb96907c55e825a411dfc8050b985911e11d4381cff"
+    },
+    {
+      "block": "2023_03072_03584",
+      "cases": 512,
+      "predictions_sha256": "40197466ea4dc77ff0dc135a8386208ece5c7a42bb3e5fff60d4539fad95fb90",
+      "score_actual_exit_sha256": "b9e9cb7335a7819a66ecb6c8c0398b07f269642f0d3fc2b1474504d6aec5374d",
+      "review_actual_exit_sha256": "85154937d65b392f1f1a4af53b3c135489382446408f100b0073507e169aa4da",
+      "independent_review_sha256": "e30f732978a665e742c742b3b853edf11209e241c9a7b33228f38b36e78228cc"
+    },
+    {
+      "block": "2023_03584_04096",
+      "cases": 512,
+      "predictions_sha256": "5273a12b9468e33e204cfadf6708ecaa6df88a664c6ed5ad0059995d611fecda",
+      "score_actual_exit_sha256": "9aec79ff2be0dd0d0a5226e9c608c4d2d30e13a606a02289516f5a734a745904",
+      "review_actual_exit_sha256": "404a9029e73628511edef3b2dda043ca77293ff0ff11795a29fc3fad665bb2c3",
+      "independent_review_sha256": "bbc0aa35df610238dc2ca9ff1334dea9ce5a17b372b5d0f029f3c060d8105266"
+    },
+    {
+      "block": "2023_04096_04608",
+      "cases": 512,
+      "predictions_sha256": "f2be4c76aaa3cdc3c82f3cec0006962e725d08dbecbce8546512e8e580f0ec88",
+      "score_actual_exit_sha256": "5f427b43b78836b66b2854984c2f50141f9f62ae827924e381cfe2816aee7403",
+      "review_actual_exit_sha256": "20454413b556a0cc91fd56f4dbe7cbfeb7e48570a31475e43517a1bf78588a16",
+      "independent_review_sha256": "fa67ea9240d5932235ff513469b9422ece479b80e5a76a17ec73fd5ad4a40794"
+    },
+    {
+      "block": "2023_04608_05120",
+      "cases": 512,
+      "predictions_sha256": "85b36b91847719a0a58720be1718c295a0d213397e83f5a37a9e6f6f5cb37108",
+      "score_actual_exit_sha256": "6463962dcc4246d51df2ba35b0637bf3c5ee3db8df40950076b6dbc5f4c3feca",
+      "review_actual_exit_sha256": "76248017a56670e7036524b74b6d9be357e49c7bae7a14226c272743b7a6494a",
+      "independent_review_sha256": "f3ea7638d36fcd7f56bc454f75529fee7878ace86e88809d4ca035597b8d13ad"
+    },
+    {
+      "block": "2023_05120_05632",
+      "cases": 512,
+      "predictions_sha256": "29a935829cf233a9e6cb92bb92429fa7098cadfd30cda40d33e326e91c1b730d",
+      "score_actual_exit_sha256": "3845fda5baba6476cc4ba376e9c586e7b8c5ee5741e7dfc4c8460978aa38cb1f",
+      "review_actual_exit_sha256": "6d4bca5687dc5f7e0316a19d1dc93b7bf2f2cdbf371cf669c3dcfd24073a54ea",
+      "independent_review_sha256": "8760f58388e655a9a1b4f34ec9904773f1298c99e602cd59308ce536720a9ec0"
+    },
+    {
+      "block": "2023_05632_06144",
+      "cases": 512,
+      "predictions_sha256": "12a880cf07cba9b8cacef39ee1da4d0c08721c543bd7d4bbbd126884bd856664",
+      "score_actual_exit_sha256": "5c2b56f384898a7686c8a4637e842e08cfa0765f516db85e90ebe1ba8b40e02a",
+      "review_actual_exit_sha256": "8725a7f0fd13a859cbf51163471eee3a90881864ce39b06613df444bd8cc1905",
+      "independent_review_sha256": "1343b14afabb4fdff50f63ab14a9cffc6b46fa17e8d7db9c778824f6c768b1a7"
+    },
+    {
+      "block": "2023_06144_06656",
+      "cases": 512,
+      "predictions_sha256": "74f6b9934a35b9e50b4d36eecf8c7a87e752af0866a13c22ea24746d9866f958",
+      "score_actual_exit_sha256": "113c1deaf7da1e6afbdaf49a652b984736428614d119275394996e395c793b50",
+      "review_actual_exit_sha256": "132fddb8e964f715aa4f3b9533a8e9e2f0ec2f7357b45b018bef312243ca891a",
+      "independent_review_sha256": "c843f5eda574f6acca8933d9151dfa4790fbc55de0c3ae45387121b4f3230a08"
+    },
+    {
+      "block": "2023_06656_07168",
+      "cases": 512,
+      "predictions_sha256": "c32ded6f4f31e8a3a236fab50ad2ad24a82f47abe8830418b7b374e5ee0b10f7",
+      "score_actual_exit_sha256": "9192674162f8ca1890e7dbfd3b2ad383e586d1a9f6a24e8e17ab6099c9c3703f",
+      "review_actual_exit_sha256": "7dab236a9a4f7b49bb64fd03bfe364b89e64c77382b238a20d76cd3c3b178031",
+      "independent_review_sha256": "0dbb5923d9e911b73a265482f0ae52fcb372b6e5075b608324e7bc34c06ac7be"
+    },
+    {
+      "block": "2023_07168_07680",
+      "cases": 512,
+      "predictions_sha256": "22e43979c4a658a7a9c56df50c1d42cad11de490157acee946d1d4ff1895d313",
+      "score_actual_exit_sha256": "958a48236e8b79a77d4ec87575a1f3b2d5ed860643c18c65e773e5f18725e940",
+      "review_actual_exit_sha256": "ad16dfb94b41e130420774e5f02cf6977c848ca8a4453dcf8d130d41d7afd8fc",
+      "independent_review_sha256": "6dc02abd9ae4bad2c373d9bfa7ad4f359de14f6e0f7eb757775b7f5e51b8a3cf"
+    },
+    {
+      "block": "2023_07680_08192",
+      "cases": 512,
+      "predictions_sha256": "5ce6d637e5094523a9c46bf7d972ae716378fb57044d726f4615146592ecf263",
+      "score_actual_exit_sha256": "397aff67cf0e837d6eb5bcc2bf3f990384805a6e01c07982910d94db5501c2b3",
+      "review_actual_exit_sha256": "304655a64cadb70343e74007deaa5dc13c95ff3cfdd32e8e975810a60973a4c0",
+      "independent_review_sha256": "0f6be353fd3dd0c52c61c58b1aa4e53cc7c9045083a93bed117e030dda916dc5"
+    },
+    {
+      "block": "2023_08192_08704",
+      "cases": 512,
+      "predictions_sha256": "49bb4e64076ad33af52c52a425f28f2dac7ccdbc18fea20923549e5d1d7d0a32",
+      "score_actual_exit_sha256": "b56586f45f95520f518d412aabd1c1f0e64b6a0f6f8057d2afe88f34394fdbb1",
+      "review_actual_exit_sha256": "44b461935f78a03616032f04364b150b073606e4c9f7aadb7172e73ef2a0e3c8",
+      "independent_review_sha256": "fdd300adad44ad419daf3545de63d2d8fb3c210fbbd80e78de41955652623e63"
+    },
+    {
+      "block": "2023_08704_09216",
+      "cases": 512,
+      "predictions_sha256": "13766a2ec129021df36baebdc02a7986a2321987d9882989d2ec5c18fdaeb7e5",
+      "score_actual_exit_sha256": "1598b3d17325d501b1fa1020d2db7f07a358dc5b8571e150a92d2c2bba7e95db",
+      "review_actual_exit_sha256": "0fa5a843a118ff5365e6c5e825007fdb58709c13e99b7fb5b7eed2d697905fb1",
+      "independent_review_sha256": "6257599422f14c86cf4d83b08baa876bdffc9a9bbc6b8820aad1d351efdc3bb1"
+    },
+    {
+      "block": "2023_09216_09728",
+      "cases": 512,
+      "predictions_sha256": "aa9790b8e0ba72b9b60f0fe3cac9fb50e9a7630fc7559dca39334cd7b4f64611",
+      "score_actual_exit_sha256": "a8c4e4c0abefecdafcf0ed6ddbf18240a83893b5dd3db970bd2c6ba5c8400046",
+      "review_actual_exit_sha256": "411c245c4c72299f303034eaf596577f579d3f324a219aaa7d994845570dd1e2",
+      "independent_review_sha256": "3a5a567a2a64018328b45df0d43c2651ca6d9ab3bac479cc2968e428aff8636c"
+    },
+    {
+      "block": "2023_09728_10240",
+      "cases": 512,
+      "predictions_sha256": "ac5bf7215293ea48cd20dcca5c22ad864e9084542ce48537ddbd5549aacc188e",
+      "score_actual_exit_sha256": "cd869e22bb14eb35b26155b2babaf3e3b549233b4aea14195cc2b0a964d008bc",
+      "review_actual_exit_sha256": "ae576d045fec1f051da7f2226a6a6bb4364486849ecb7a2b76157deb3b83d579",
+      "independent_review_sha256": "a24b4b66c178b51a6e9ba9282d7ce20e697b023d8fa56c08ceeaebcbff6fe50d"
+    },
+    {
+      "block": "2023_10240_10752",
+      "cases": 512,
+      "predictions_sha256": "15d26c9d75a1a1218ba813950172e8cdd48b6a12c0895faf9009454995bf0dce",
+      "score_actual_exit_sha256": "51f461269a78b48e86539739220b5cb9505d1f8ba5c37d77197ce088b352968d",
+      "review_actual_exit_sha256": "aed8e53f3ecacc8d050971fd8d42a69c16895f6d79daa296ca9ca7eeb264144a",
+      "independent_review_sha256": "79862f9ede82f7b2a16f2864e18c4df170700fd6ecd726e46a1ecc4b550c1c99"
+    },
+    {
+      "block": "2023_10752_11188",
+      "cases": 436,
+      "predictions_sha256": "a2d46ec2ca026d077e05f6353d7495be2d63a5936e4b17790fba4d87fec31575",
+      "score_actual_exit_sha256": "c8095f11f5bf2ec5fc11c9f01212dc26230183cbc62aef347d59c414f354f854",
+      "review_actual_exit_sha256": "74d5fc3ee76db615202faec387c4c115dfb41c60cc619f97bf7beb4b80150d96",
+      "independent_review_sha256": "fd934214f3e43a01de6ab2586a33c798bfe07695b9dfaa60b1a732e217ec88d9"
+    }
+  ]
+}

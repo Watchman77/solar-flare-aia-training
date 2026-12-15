@@ -1,0 +1,156 @@
+--- aia_score_2022_block.py
++++ aia_score_2023_block.py
+@@ -1,4 +1,4 @@
+-"""Score one released remaining 2022 block using pinned read-only inputs."""
++"""Score one released 2023 block using pinned read-only inputs."""
+ 
+ import csv
+ import ctypes
+@@ -45,11 +45,11 @@
+ 
+ def block_plan(bundle, release, block_id):
+     entry = next((entry for entry in release["blocks"] if entry["block"] == block_id), None)
+-    require(entry is not None and block_id != "2022_00000_00512", "Block is outside the continuation release")
++    require(entry is not None, "Block is outside the continuation release")
+     path = bundle / "plans" / (block_id + ".json")
+     check_pin(path, entry["plan_sha256"])
+     plan = read(path)
+-    require(plan["block"] == block_id and plan["cohort"] == "primary_cycle25" and plan["year"] == 2022,
++    require(plan["block"] == block_id and plan["cohort"] == "primary_cycle25" and plan["year"] == 2023,
+             "Unexpected block plan")
+     return plan
+ 
+@@ -77,7 +77,7 @@
+     require(len(pending) == 87 and all(b["stored_year"] in (2022, 2023, 2024, 2026) for b in pending),
+             "Pending support changed")
+     block = next(block for block in pending if block["block"] == plan["block"])
+-    require(block["stored_year"] == 2022 and block["start"] == plan["start"]
++    require(block["stored_year"] == 2023 and block["start"] == plan["start"]
+             and block["stop"] == plan["stop"], "Block boundaries changed")
+     ids = [case for batch in plan["batches"] for case in batch]
+     require(ids == block["ids"] and len(ids) == len(set(ids)) == block["n"]
+@@ -87,7 +87,7 @@
+ 
+     files = {Path(name).name: root / name for name in plan["frozen_artifacts"]}
+     with gzip.open(files["index.csv.gz"], "rt", newline="") as source:
+-        rows = [row for row in csv.DictReader(source) if row["stored_year"] == "2022"][block["start"]:block["stop"]]
++        rows = [row for row in csv.DictReader(source) if row["stored_year"] == "2023"][block["start"]:block["stop"]]
+     require([row["target_sample_id"] for row in rows] == ids, "Frozen index order changed")
+     require([int(row["sharp16_row"]) for row in rows] == block["sharp16_rows"], "SHARP index changed")
+     require(sum(int(row["label_48h_final"]) for row in rows) == block["positives"], "Labels changed")
+@@ -191,7 +191,7 @@
+                     require(np.isclose(logit, expected["raw_logit"], rtol=1e-5, atol=1e-5)
+                             and np.isclose(probability, expected["calibrated_probability"], rtol=1e-5, atol=1e-5)
+                             and decision == expected["prediction"], "Original endpoint prediction mismatch")
+-                record = dict(id=ident, stored_year=2022, HARPNUM=int(row["HARPNUM"]),
++                record = dict(id=ident, stored_year=2023, HARPNUM=int(row["HARPNUM"]),
+                               NOAA_AR_clean=int(row["NOAA_AR_clean"]), region_component_id=row["region_component_id"],
+                               sharp16_row=int(row["sharp16_row"]), y_true=int(row["label_48h_final"]),
+                               raw_logit=float(logit), raw_probability=float(expit(logit)),
+--- review_aia_2022_block.py
++++ review_aia_2023_block.py
+@@ -1,4 +1,4 @@
+-"""Independently reconcile one released 2022 block without CUDA replay."""
++"""Independently reconcile one released 2023 block without CUDA replay."""
+ 
+ import csv
+ import gzip
+@@ -12,7 +12,7 @@
+ import numpy as np
+ import torch
+ 
+-from aia_score_2022_block import block_plan, check_pin, load, read, require, sha, write
++from aia_score_2023_block import block_plan, check_pin, load, read, require, sha, write
+ 
+ 
+ def worker_exit_is_eligible(receipt, release):
+@@ -61,10 +61,10 @@
+     check_pin(root / name, digest)
+ check_pin(root / "metadata/pending_blocks.json", plan["block_manifest_sha256"])
+ block = next(row for row in read(root / "metadata/pending_blocks.json") if row["block"] == block_id)
+-require(block["stored_year"] == 2022 and block["start"] == plan["start"]
++require(block["stored_year"] == 2023 and block["start"] == plan["start"]
+         and block["stop"] == plan["stop"], "Wrong review scope")
+ with gzip.open(files["index.csv.gz"], "rt", newline="") as stream:
+-    original = [row for row in csv.DictReader(stream) if row["stored_year"] == "2022"][block["start"]:block["stop"]]
++    original = [row for row in csv.DictReader(stream) if row["stored_year"] == "2023"][block["start"]:block["stop"]]
+ slots = ["history_uri_tminus288", "history_uri_tminus192", "history_uri_tminus96"]
+ uris = {row[slot] for row in original for slot in slots}
+ with (bundle / "mapping.csv").open(encoding="utf-8", newline="") as stream:
+@@ -94,7 +94,7 @@
+     ident = source["target_sample_id"]
+     index = int(source["sharp16_row"])
+     require(ident == row["id"] == block["ids"][i] and index == row["sharp16_row"] == block["sharp16_rows"][i]
+-            and row["batch"] == i // 8 and row["stored_year"] == 2022, "Case order or grouping mismatch")
++            and row["batch"] == i // 8 and row["stored_year"] == 2023, "Case order or grouping mismatch")
+     for name in ("HARPNUM", "NOAA_AR_clean"):
+         require(int(source[name]) == row[name], f"Metadata mismatch: {name}")
+     require(source["region_component_id"] == row["region_component_id"]
+--- aia_2022_supervisor.py
++++ aia_2023_supervisor.py
+@@ -1,4 +1,4 @@
+-"""Run the sealed 2022 continuation once, with block-by-block review."""
++"""Run the sealed 2023 continuation once, with block-by-block review."""
+ 
+ import ctypes
+ import json
+@@ -9,7 +9,7 @@
+ import time
+ from pathlib import Path
+ 
+-from aia_score_2022_block import block_plan, check_pin, read, require, sha, write
++from aia_score_2023_block import block_plan, check_pin, read, require, sha, write
+ 
+ 
+ def bytes_used(folder):
+@@ -119,10 +119,10 @@
+                          "predictions_sha256": sha(payload),
+                          "review_path": str(review_path), "review_sha256": sha(review_path)})
+     expected = [case for block in pending for case in block["ids"]]
+-    require(ids == expected and len(ids) == len(set(ids)) == 9009, "2022 year reconciliation failed")
+-    write(output_root / "2022_reconciliation.json", {"year": 2022, "cohort": "primary_cycle25",
++    require(ids == expected and len(ids) == len(set(ids)) == 11188, "2023 year reconciliation failed")
++    write(output_root / "2023_reconciliation.json", {"year": 2023, "cohort": "primary_cycle25",
+           "cases": len(ids), "blocks": evidence, "ordered_ids": ids, "duplicates": 0, "omissions": 0,
+-          "scope": "2022 only. No full-primary performance computed."})
++          "scope": "2023 only. No full-primary performance computed."})
+ 
+ 
+ def main(bundle, output_root):
+@@ -137,15 +137,15 @@
+     block_manifest = dataset / "metadata/pending_blocks.json"
+     check_pin(block_manifest, release["block_manifest_sha256"])
+     all_blocks = read(block_manifest)
+-    pending = [row for row in all_blocks if row["stored_year"] == 2022 and row["cohort"] == "primary_cycle25"]
+-    accepted_ids = ["2022_00000_00512", "2022_00512_01024", "2022_01024_01536"]
++    pending = [row for row in all_blocks if row["stored_year"] == 2023 and row["cohort"] == "primary_cycle25"]
++    accepted_ids = []
+     offset = len(accepted_ids)
+-    require(len(all_blocks) == 87 and len(pending) == 18
++    require(len(all_blocks) == 87 and len(pending) == 22
+             and [row["block"] for row in pending[:offset]] == accepted_ids
+             and [entry["block"] for entry in release["accepted_prior"]] == accepted_ids
+-            and sum(row["n"] for row in pending[offset:]) == 7473
++            and sum(row["n"] for row in pending[offset:]) == 11188
+             and [row["block"] for row in pending[offset:]] == [entry["block"] for entry in release["blocks"]],
+-            "2022 continuation scope differs from the sealed release")
++            "2023 continuation scope differs from the sealed release")
+     for prior in release["accepted_prior"]:
+         check_pin(Path(prior["scored_path"]) / "cases.partial.jsonl", prior["predictions_sha256"])
+         review_dir = Path(prior["review_path"])
+@@ -177,13 +177,13 @@
+         out.mkdir()
+         write(out / "run_provenance.json", {"release_sha256": sha(bundle / "release.json"),
+               "plan_sha256": sha(bundle / "plans" / (ident + ".json")), "block": ident})
+-        command = [sys.executable, "-B", str(bundle / "aia_score_2022_block.py"), str(bundle), str(out), ident]
++        command = [sys.executable, "-B", str(bundle / "aia_score_2023_block.py"), str(bundle), str(out), ident]
+         if not supervise(command, out, limits["score_seconds_per_block"],
+                          limits["output_bytes_per_block"], reserve, expected, budget):
+             print(f"Scoring stopped at {ident}. No automatic retry.", flush=True)
+             return 1
+         require(time.monotonic() < deadline, "Cumulative time reached before independent review")
+-        review = [sys.executable, "-B", str(bundle / "review_aia_2022_block.py"), str(bundle), str(out), ident]
++        review = [sys.executable, "-B", str(bundle / "review_aia_2023_block.py"), str(bundle), str(out), ident]
+         if not run_bounded(review, out, min(limits["review_seconds_per_block"], deadline - time.monotonic()),
+                            limits["output_bytes_per_block"], reserve, "review_", budget):
+             print(f"Independent review stopped at {ident}. No automatic retry.", flush=True)

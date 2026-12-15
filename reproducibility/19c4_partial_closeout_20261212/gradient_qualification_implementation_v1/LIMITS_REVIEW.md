@@ -1,0 +1,9 @@
+# Pre-result numerical review
+
+The classification endpoint keeps its original rtol=1e-5, atol=1e-5 and exact frozen decisions. Mode comparison uses the same logit tolerance at each sampled point across every slot.
+
+The expected cross-slot derivative is zero for a structurally separable evaluation graph. Require both a maximum-component and aggregate-L1 bound of 1e-8 + 1e-5 times the corresponding diagonal measure. The absolute floor covers near-zero or zero diagonal gradients without dividing by them. The relative term is about 84 FP32 epsilons and is deliberately a small contamination budget, not a claim that FP32 errors are bounded by it. The two tests separately reject concentrated and dispersed coupling.
+
+For on-slot scalar-versus-sum equivalence, require elementwise 1e-7 + 1e-3 times scalar magnitude and relative L1 at most 1e-3 using max(scalar mass, 1e-8) as denominator. Elementwise comparison keeps large errors from hiding in reductions and the mass check prevents numerous small errors from accumulating unnoticed. A 0.1% gradient-mass budget is two orders of magnitude below the frozen attribution map stability cutoff of 0.10. These are prospective engineering thresholds for the sampled qualification, not estimates of attribution error or historical acceptance limits. Near-zero reference mass makes the aggregate check stringent. Failure is retained without post-result adjustment. CPU fixtures must cover separability, deliberate coupling, zero gradients, and an off-slot failure in the second branch.
+
+Every real point reports an 8-by-8 derivative audit per applicable branch (one AIA branch, two fusion branches). The wrapper and alternate forward are tested without changing parameter states. Both phases run at most 40 real forwards and 180 real VJPs, with synthetic CPU controls separate. Successful qualification is limited to the four pinned batches and five path points. No production attribution is permitted.

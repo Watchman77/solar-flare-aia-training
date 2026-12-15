@@ -1,0 +1,17 @@
+[
+  {
+    "suite": "test_windows_gpu_guard_v4.py",
+    "actual_exit": 0,
+    "script_sha256": "5a174fc9066f3b030e112bc119b3ed97f729312c862ea6f1300cdbb259edfa0d"
+  },
+  {
+    "suite": "test_windows_gpu_guard_v5.py",
+    "actual_exit": 0,
+    "script_sha256": "8dc4b15b29fb9a17db1123d4cc5c33e1ea3b6c3ec275eeaa62c8da7517b09dbd"
+  },
+  {
+    "suite": "test_aia_first_block_supervisor.py",
+    "actual_exit": 0,
+    "script_sha256": "75fef240a62676f10e5ba54ae91ba9f6e3f49dd01ddc9281beed5542c32fb046"
+  }
+]

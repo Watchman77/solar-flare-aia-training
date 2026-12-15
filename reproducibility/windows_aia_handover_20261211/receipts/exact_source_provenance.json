@@ -1,0 +1,262 @@
+{
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/preflight.py": {
+    "sha256": "7eedf448e0f9d57a46006b4fecfb5d5deb84c2c70308f8e2b4bac7566f979906",
+    "bytes": 4543,
+    "origin": "School preprocessing canary source directory"
+  },
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/svml_windows.s": {
+    "sha256": "c48646a9bd27996be93aea9c3d4792418bb0fda250710a0942aacbb2d74adafe",
+    "bytes": 14397,
+    "origin": "School preprocessing canary source directory"
+  },
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/bridge.s": {
+    "sha256": "180c3bf1290ac9bc6f0a06b6168f9b6317ea5fa43a31535851067d4ca6467e80",
+    "bytes": 1960,
+    "origin": "School preprocessing canary source directory"
+  },
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/guard.c": {
+    "sha256": "87e7a6707a5c5f006b10815c8730caff5a474b2460632b35fc5add2fe0a12873",
+    "bytes": 836,
+    "origin": "School preprocessing canary source directory"
+  },
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/canary.py": {
+    "sha256": "cc7c7f9ea28cd387ad1e072f4a62d7f79fd4517f11242ec3b5c85abcde6016b3",
+    "bytes": 3554,
+    "origin": "School preprocessing canary source directory"
+  },
+  "references/svml/original_svml/svml_z0_asinh_s_la.s": {
+    "sha256": "0455b000b2f2ae5b8fa518652222529b00c85776a133f9f517a44059ce638a50",
+    "bytes": 16163,
+    "origin": "Recovered preprocessing source bundle"
+  },
+  "references/svml/original_svml/SVML_LICENSE.txt": {
+    "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+    "bytes": 1543,
+    "origin": "Recovered preprocessing source bundle"
+  },
+  "references/svml/original_svml/source_pins.json": {
+    "sha256": "9affbcf49d5cf93bd1cf4861963e07708486bb725b2ed8869a4cec27a81d9ad8",
+    "bytes": 508,
+    "origin": "Recovered preprocessing source bundle"
+  },
+  "references/svml/original_svml/constant_table_provenance.json": {
+    "sha256": "347619b316962cf7c890e58ce557dcf5d4820dba3734c9fc637d109636f0f44c",
+    "bytes": 364,
+    "origin": "Recovered preprocessing source bundle"
+  },
+  "references/svml/windows_candidate_and_static_evidence/svml_coff_metadata_only.s": {
+    "sha256": "540aa05cd1ad09c88da650c4face0a5ef122c9fff214ce8e5b02bced707ec73a",
+    "bytes": 13606,
+    "origin": "Recovered preprocessing source bundle"
+  },
+  "runtime/aia_preprocessing_runs/20261211_svml_canary/SVML_LICENSE.txt": {
+    "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+    "bytes": 1543,
+    "origin": "School canary licence"
+  },
+  "references/diagnostic/run_diagnostic.py": {
+    "sha256": "cc5b10414f82555dce7ebe5057f42b92be83ad746f048000ed59ad542f12a8dc",
+    "bytes": 8884,
+    "origin": "Frozen school diagnostic package"
+  },
+  "references/diagnostic/run_diagnostic_remaining66.py": {
+    "sha256": "fa7bd7e5c21ba1e9a1cd41cbba1fd998fba2cd6dd5fccda08ccf683a6e5456ac",
+    "bytes": 8962,
+    "origin": "Frozen school diagnostic package"
+  },
+  "references/diagnostic/frozen_kernel.py": {
+    "sha256": "6e1bc00b47aeb5e17aef7b1ad0f57b3053f2291e5d6f7a8c15de3c76e1e8825b",
+    "bytes": 8468,
+    "origin": "Frozen school diagnostic package"
+  },
+  "runtime/aia_preprocessing_runs/windows_gpu_guard_v4.py": {
+    "sha256": "df274b629e1294ac295725a1f3abf1beb3767a11ba786fd5b9d4b0ce5c1026b7",
+    "bytes": 9722,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/wddm_evidence_v4.ps1": {
+    "sha256": "1ea1d1463eaad4d59bfd69bba5ffce89c168bb97b7b127966af12ee025e61f56",
+    "bytes": 1371,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/windows_gpu_guard_v5.py": {
+    "sha256": "450800bc1855d8775036a5eab2dd25f35fb9b24a12bae825c7d4a9535042674b",
+    "bytes": 10674,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/test_windows_gpu_guard_v4.py": {
+    "sha256": "5a174fc9066f3b030e112bc119b3ed97f729312c862ea6f1300cdbb259edfa0d",
+    "bytes": 3256,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/test_windows_gpu_guard_v5.py": {
+    "sha256": "8dc4b15b29fb9a17db1123d4cc5c33e1ea3b6c3ec275eeaa62c8da7517b09dbd",
+    "bytes": 3765,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/launch_validation.py": {
+    "sha256": "7c849ac1a949e27ba90da30dd3e288d90d08ec909ba3bbbaad434cf625776be2",
+    "bytes": 1303,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/aia_preprocessing_runs/validate_candidate.py": {
+    "sha256": "8b62704621622a8e07432a88eb18ed21f779767c7d4ae2d572c00e4a823b0840",
+    "bytes": 7929,
+    "origin": "School bounded diagnostic source directory"
+  },
+  "runtime/Run-AiaCudaChecks-v4.ps1": {
+    "sha256": "5413c3a74e56abffc5461cafc5ffedcab8c624e87a836c999a9cd6e0d80b704a",
+    "bytes": 1246,
+    "origin": "School diagnostic launcher"
+  },
+  "controllers/first_2022/aia_first_block_supervisor.py": {
+    "sha256": "c1b4e3a1c7003438aa40b423d37a3a9d6b9a226f659fb87041456fd82e1918cc",
+    "bytes": 5125,
+    "origin": "Sealed local controller bundle/aia_first_block_controller_20261211"
+  },
+  "controllers/first_2022/aia_score_first_block.py": {
+    "sha256": "ddb03b673720203a60263b9d452dd60e7d684022a454dcfc2cde12f41c48b5cf",
+    "bytes": 10160,
+    "origin": "Sealed local controller bundle/aia_first_block_controller_20261211"
+  },
+  "controllers/first_2022/aia_windows_controller_inputs.py": {
+    "sha256": "4a7c17745032eb52c11be259f4d53cbf5e6813a5865771d8b9a8edead03ee6b9",
+    "bytes": 1591,
+    "origin": "Sealed local controller bundle/aia_first_block_controller_20261211"
+  },
+  "controllers/first_2022/review_aia_first_block.py": {
+    "sha256": "dc389069f6aeca4da4409d6b4eaef309018fc6fae36592a0497afc650ecf62aa",
+    "bytes": 6321,
+    "origin": "Sealed local controller bundle/aia_first_block_controller_20261211"
+  },
+  "controllers/first_2022/test_aia_first_block_supervisor.py": {
+    "sha256": "75fef240a62676f10e5ba54ae91ba9f6e3f49dd01ddc9281beed5542c32fb046",
+    "bytes": 3589,
+    "origin": "Sealed local controller bundle/aia_first_block_controller_20261211"
+  },
+  "controllers/2022/aia_2022_supervisor.py": {
+    "sha256": "c6bac191c23d32fc0a54d2da57ae9f0a1cd9bad93e829c08a97099b5ce1222b4",
+    "bytes": 11417,
+    "origin": "Sealed local controller bundle/aia_2022_v5_continuation_controller_20261211"
+  },
+  "controllers/2022/aia_score_2022_block.py": {
+    "sha256": "a257b1c579f473257848021961ce9866dc61ec3a98ffc7220e1c4e73a3b55289",
+    "bytes": 11628,
+    "origin": "Sealed local controller bundle/aia_2022_v5_continuation_controller_20261211"
+  },
+  "controllers/2022/aia_windows_controller_inputs.py": {
+    "sha256": "4a7c17745032eb52c11be259f4d53cbf5e6813a5865771d8b9a8edead03ee6b9",
+    "bytes": 1591,
+    "origin": "Sealed local controller bundle/aia_2022_v5_continuation_controller_20261211"
+  },
+  "controllers/2022/review_aia_2022_block.py": {
+    "sha256": "a13b7634fdeb3912de36672d25a29df7e29c9ffb9a1b15ffc7af7c29a6c74955",
+    "bytes": 7652,
+    "origin": "Sealed local controller bundle/aia_2022_v5_continuation_controller_20261211"
+  },
+  "controllers/2023/aia_2023_supervisor.py": {
+    "sha256": "3973f6853b1aa6c412f3615899a4dbecbbd2e44f13f4a9c5e09c2d394a1db5e1",
+    "bytes": 11562,
+    "origin": "Sealed local controller bundle/aia_2023_v5_controller_20261211"
+  },
+  "controllers/2023/aia_score_2023_block.py": {
+    "sha256": "9a9c6ec8e42c39704a26555e0764e5af2f35b8e2da3a127ab9009aa5c02678bd",
+    "bytes": 11794,
+    "origin": "Sealed local controller bundle/aia_2023_v5_controller_20261211"
+  },
+  "controllers/2023/aia_windows_controller_inputs.py": {
+    "sha256": "4a7c17745032eb52c11be259f4d53cbf5e6813a5865771d8b9a8edead03ee6b9",
+    "bytes": 1591,
+    "origin": "Sealed local controller bundle/aia_2023_v5_controller_20261211"
+  },
+  "controllers/2023/review_aia_2023_block.py": {
+    "sha256": "feda06efd1c9423dd84e5988c248c60419b814bc59b5c0d3717b77292e8b2787",
+    "bytes": 7785,
+    "origin": "Sealed local controller bundle/aia_2023_v5_controller_20261211"
+  },
+  "controllers/2023/2023_scope_changes.diff": {
+    "sha256": "da1f066043bc647b522faa164001db699d781cd9db0300762c6d92dbd96d5142",
+    "bytes": 9617,
+    "origin": "Sealed local controller bundle/aia_2023_v5_controller_20261211"
+  },
+  "controllers/2024/aia_2024_supervisor.py": {
+    "sha256": "0377ecb3346f61efa81026b3f04df485479e910c80175e61f86eb047fd5509fa",
+    "bytes": 11562,
+    "origin": "Sealed local controller bundle/aia_2024_v5_controller_20261211"
+  },
+  "controllers/2024/aia_score_2024_block.py": {
+    "sha256": "0c59bcf7e3ab5601cfc0cac89a22668679728fc71531f291014db61f3f861690",
+    "bytes": 11794,
+    "origin": "Sealed local controller bundle/aia_2024_v5_controller_20261211"
+  },
+  "controllers/2024/aia_windows_controller_inputs.py": {
+    "sha256": "4a7c17745032eb52c11be259f4d53cbf5e6813a5865771d8b9a8edead03ee6b9",
+    "bytes": 1591,
+    "origin": "Sealed local controller bundle/aia_2024_v5_controller_20261211"
+  },
+  "controllers/2024/review_aia_2024_block.py": {
+    "sha256": "e23215a312bbcae904f9ab06b083d7b95b95037b477b04812ffc4bd88e73beb9",
+    "bytes": 7785,
+    "origin": "Sealed local controller bundle/aia_2024_v5_controller_20261211"
+  },
+  "controllers/2024/2024_scope_changes.diff": {
+    "sha256": "9165b43bb00dece63edf00af998b21fef8271ef1f23e27075084faab81dcafd4",
+    "bytes": 9191,
+    "origin": "Sealed local controller bundle/aia_2024_v5_controller_20261211"
+  },
+  "tools/prepare_aia_2023_release.py": {
+    "sha256": "c2d1f156e059a21269a76656e7c360166a4b143a175d8586597233f9c6b036cf",
+    "bytes": 13867,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "tools/prepare_aia_2024_release.py": {
+    "sha256": "5385b6bb13835c936af1465ae51025f3bf4195315b0dd3105206b9acd29dfea8",
+    "bytes": 12344,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "tools/prepare_aia_first_block.py": {
+    "sha256": "85d7491d4ecf2d349c7cda2aaa7e04219a0cbdddf34f530753c5f70c16181348",
+    "bytes": 5317,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "tools/verify_aia_inventory_mapping.py": {
+    "sha256": "52dd0625d4daca76dc2e4f4e255ca9b8ed4d31e62aa342386e9176a619056182",
+    "bytes": 3735,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "tools/verify_aia_school.py": {
+    "sha256": "95ff857c2ea428835077f5965615287f803d713a533a4a9fbaff2c171fe2a1fe",
+    "bytes": 4331,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "tools/reconcile_aia_primary_2021_2025.py": {
+    "sha256": "49c072d42402f59b6d68c390a252d050735fb8564b6369c12ffd92ae632823ac",
+    "bytes": 8752,
+    "origin": "School project workspace, preparation or verification source"
+  },
+  "receipts/primary_2021_2025_reconciliation.json": {
+    "sha256": "cfaae8473d24cc0411214bb4c7973cbe3e8c863325677263ca5e35882351bccd",
+    "bytes": 34360,
+    "origin": "School primary read-only reconciliation"
+  },
+  "receipts/primary_reconciliation_actual_exit.json": {
+    "sha256": "bf75ada46c7c57a15f706f3d6c0a5a224773764cb53964cdd7359df223073614",
+    "bytes": 211,
+    "origin": "School primary read-only reconciliation actual exit"
+  },
+  "receipts/primary_2022_completion_seal.json": {
+    "sha256": "7d9727defb6c999b097b1185bfc31bc3af03334ebc7c33fc26801993242402c6",
+    "bytes": 6739,
+    "origin": "School completed-year seal"
+  },
+  "receipts/primary_2023_completion_seal.json": {
+    "sha256": "f5f718767ee7f064661380068e31a47a558366ce1f1efafe75635b7679cb4510",
+    "bytes": 11455,
+    "origin": "School completed-year seal"
+  },
+  "receipts/primary_2024_completion_seal.json": {
+    "sha256": "f355862408db490d3df241d67607b2000ec985c9cb205d28e1b36c4e68bc7e15",
+    "bytes": 12036,
+    "origin": "School completed-year seal"
+  }
+}

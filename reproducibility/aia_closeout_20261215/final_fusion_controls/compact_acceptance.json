@@ -1,0 +1,50 @@
+{
+  "release_sha256": "0ccf162caa9544cab4d85c93b9a3d12f84cb2fbecceac6729e9dc80c0d79f9ae",
+  "supervisor_exit_sha256": "6d2b7e1ae1fdf6ce684c3744ab58efbfa92dde737cdfb39904ee5a00d0120d3a",
+  "counts": {
+    "zero": 7,
+    "controls": 77
+  },
+  "actual_exits": {
+    "zero_worker": {
+      "actual_exit": 0,
+      "reason": "child_exit",
+      "seconds": 47.578000000008615
+    },
+    "zero_reviewer": {
+      "actual_exit": 0,
+      "reason": "child_exit",
+      "seconds": 48.14100000000326
+    },
+    "controls_worker": {
+      "actual_exit": 0,
+      "reason": "child_exit",
+      "seconds": 403.625
+    },
+    "controls_reviewer": {
+      "actual_exit": 0,
+      "reason": "child_exit",
+      "seconds": 235.32799999999406
+    }
+  },
+  "output_bytes": 1591331750,
+  "flag_counts": {},
+  "upstream_seal_sha256": "5c7ed43a204a1d7ecf484ef859026647e69ee1e220be2e5f52b5f7bb83b910bb",
+  "scope": {
+    "cases": 7,
+    "region_components": 4,
+    "resolutions": [
+      64,
+      256
+    ],
+    "exact_replay": true
+  },
+  "initial_admission_failure": {
+    "upstream_sha256": "ec116935e06221369e04d3f9b43896e4549c95d45f1e5b9396e4852767b0647f",
+    "actual_exit": 1
+  },
+  "original_exact_replay_failure": {
+    "upstream_sha256": "2d75e5e0b8d4e5cc3414fd89e5b87589ee531509a86b59818e938c651414ad33",
+    "actual_exit": 1
+  }
+}

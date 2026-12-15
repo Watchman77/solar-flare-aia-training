@@ -1,0 +1,34 @@
+{
+  "candidate_sha256": "94a382d10794a3e86a53300a0b20d50b133194f3386771b646d536940102a730",
+  "gpu_guard_version": "v4",
+  "guard_sha256": "df274b629e1294ac295725a1f3abf1beb3767a11ba786fd5b9d4b0ce5c1026b7",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "exact_decisions": 74,
+  "logits_within_tolerances": 74,
+  "probabilities_within_tolerances": 74,
+  "runs": {
+    "8": {
+      "actual_process_exit": 0,
+      "elapsed_seconds": 26.764999999999418,
+      "cases": 8,
+      "original_batches": 1,
+      "model_state_unchanged": true,
+      "exact_aia": 8,
+      "exact_sharp": 8,
+      "actual_exit_artifact_sha256": "46103d185c5840d31d5147d7d1ad8e728855ca06190dece0047b31e9fed66eb4",
+      "per_run_manifest_sha256": "3587389cbaadd263685389251f6dcb43526f5aca87d9a653728dc3e0a0febf58"
+    },
+    "66": {
+      "actual_process_exit": 0,
+      "elapsed_seconds": 31.82800000000134,
+      "cases": 66,
+      "original_batches": 11,
+      "model_state_unchanged": true,
+      "exact_aia": 66,
+      "exact_sharp": 66,
+      "actual_exit_artifact_sha256": "e70ddab25925ee6ce47fd166b216c70d9c337c4a188362b9562939eaab820f45",
+      "per_run_manifest_sha256": "917ff2c3c410971ac7d61349f6fe36586faf3664d9be4c8ae33c4b4d44a52171"
+    }
+  }
+}

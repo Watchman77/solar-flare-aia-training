@@ -1,0 +1,9 @@
+# AIA lightweight research closeout
+
+The [cohort results](AIA_COMPLETE_COHORT_RESULTS.md) report 45,403 primary cases and 12,159 supplementary cases separately and disclose prior inspection. Aggregate tables, reliability figures and their plotting source are in [cohort](cohort/). The [SHARP16 comparison](sharp16_comparison/MANUSCRIPT_COMPARISON_TABLES.md) was single-seed and unequal-capacity. Neither cohort established a paired AP or TSS advantage.
+
+The [original explanation closeout](../19c4_partial_closeout_20261212/README.md) covers **125/132 completed pairs with seven blocked**. One 64-step completeness failure was retained. Its 256-step map passed. The separate [final-fusion controls](final_fusion_controls/compact_acceptance.json) passed exact replay for 84 target-condition maps across seven fixed cases and four region components. These controls are case-level diagnostics. GOES predictor admission and modelling remain open.
+
+The [completion ledger](AIA_COMPLETION_LEDGER.md) records the current scope. Earlier handover and closeout documents are dated evidence. The [notebooks](notebooks/) are historical source snapshots with outputs, attachments and private metadata stripped. Local paths and bucket identities are placeholders. The [publication hashes](PUBLICATION_HASHES.json) distinguish public bytes from source bytes. Original execution receipts bind locally sealed artifacts. Sources referencing those artifacts require separate input and path bindings. Figures included here use aggregate data. Per-case data and model weights stay in controlled storage.
+
+For the Windows supervisor fixture, add the handover `runtime/aia_preprocessing_runs` folder to `PYTHONPATH`. For final-fusion wrapper fixtures, set `AIA_V3_TEST_WRAPPER` to the included `19c4_integrated_gradients_kernel_v2.py`. The historical 19C4 release-bound tests also require the original grouping and qualification/production contracts held with the local evidence.
